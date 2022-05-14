@@ -43,4 +43,4 @@ Next there's the "Generate Name" button. This will generate a random name for yo
 
 Finally, the "Show Dragon" Button. This will show you the Current Dragon that you have but in a prettier format. Here's an Example of what it would look like:
 
-![final](https://user-images.githubusercontent.com/32539080/168429931-9742f5cb-9f89-4e25-bf4a-4cd9f4f997e4.png)
+![final](https://user-images.githubusercontent.com/32539080/168432581-03e0181d-440f-453d-a421-9f2ba0268a48.png)
