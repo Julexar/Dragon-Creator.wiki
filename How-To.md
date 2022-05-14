@@ -2,7 +2,7 @@ Here you can find a quick Guide on how to use the Dragon Creator.
 
 When you type `!creator`, the following Menu will be sent:
 
-![menu](https://user-images.githubusercontent.com/32539080/168429427-7f62ba1f-18d8-4201-a3e1-0d2a38a207e1.png)
+![menu](https://user-images.githubusercontent.com/32539080/168430648-81460135-8121-4eff-b05a-7b3caec01a14.png)
 
 Here you can change everthing about your Dragon.
 
