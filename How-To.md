@@ -39,6 +39,8 @@ Once you click on this Button, it will give you a Prompt, where you can choose f
 
 ![personalityselect](https://user-images.githubusercontent.com/32539080/168429853-786def54-9fd5-4735-bff5-034168ae218c.png)
 
+Next there's the "Generate Name" button. This will generate a random name for your dragon. If you want a Custom name, you can always change it by clicking the Button next to Name.
+
 Finally, the "Show Dragon" Button. This will show you the Current Dragon that you have but in a prettier format. Here's an Example of what it would look like:
 
 ![final](https://user-images.githubusercontent.com/32539080/168429931-9742f5cb-9f89-4e25-bf4a-4cd9f4f997e4.png)
