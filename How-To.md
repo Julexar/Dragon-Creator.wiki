@@ -2,7 +2,7 @@ Here you can find a quick Guide on how to use the Dragon Creator.
 
 When you type `!creator`, the following Menu will be sent:
 
-![menu](https://user-images.githubusercontent.com/32539080/168430648-81460135-8121-4eff-b05a-7b3caec01a14.png)
+![menu](https://user-images.githubusercontent.com/32539080/169060894-70ffc763-15a5-4346-bc4f-e0fe41fd547d.png)
 
 Here you can change everthing about your Dragon.
 
@@ -40,6 +40,8 @@ Once you click on this Button, it will give you a Prompt, where you can choose f
 ![personalityselect](https://user-images.githubusercontent.com/32539080/168429853-786def54-9fd5-4735-bff5-034168ae218c.png)
 
 Next there's the "Generate Name" button. This will generate a random name for your dragon. If you want a Custom name, you can always change it by clicking the Button next to Name.
+
+There's also the "Generate Hoard" button. This will generate all the money and items in your Dragon's Hoard.
 
 Finally, the "Show Dragon" Button. This will show you the Current Dragon that you have but in a prettier format. Here's an Example of what it would look like:
 
