@@ -46,3 +46,5 @@ There's also the "Generate Hoard" button. This will generate all the money and i
 Finally, the "Show Dragon" Button. This will show you the Current Dragon that you have but in a prettier format. Here's an Example of what it would look like:
 
 ![final](https://user-images.githubusercontent.com/32539080/168432581-03e0181d-440f-453d-a421-9f2ba0268a48.png)
+
+In Version 1.5 this will instead create a Handout.
